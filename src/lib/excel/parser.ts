@@ -7,11 +7,11 @@ import type { GSCRawRow } from "@/types/gsc";
  * Excel dosyasini parse eder ve sayfa bilgilerini dondurur.
  */
 export async function parseExcelFile(
-  buffer: Buffer,
+  buffer: ArrayBuffer | Uint8Array,
   fileName: string
 ): Promise<ExcelParseResult> {
   const workbook = new ExcelJS.Workbook();
-  await workbook.xlsx.load(buffer);
+  await workbook.xlsx.load(buffer as ArrayBuffer);
 
   const sheets: ExcelSheetInfo[] = [];
   const suggestedMappings: Record<string, ColumnMapping> = {};
@@ -65,12 +65,12 @@ export async function parseExcelFile(
  * Belirli bir sayfanin verilerini GSCRawRow[] olarak oku.
  */
 export async function readSheetData(
-  buffer: Buffer,
+  buffer: ArrayBuffer | Uint8Array,
   sheetName: string,
   mapping: ColumnMapping
 ): Promise<GSCRawRow[]> {
   const workbook = new ExcelJS.Workbook();
-  await workbook.xlsx.load(buffer);
+  await workbook.xlsx.load(buffer as ArrayBuffer);
 
   const worksheet = workbook.getWorksheet(sheetName);
   if (!worksheet) {

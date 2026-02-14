@@ -5,7 +5,7 @@ import {
   Upload,
   TrendingUp,
   AlertTriangle,
-  MousePointerOff,
+  MousePointer2Off,
   TrendingDown,
   ArrowRight,
   BarChart3,
@@ -20,7 +20,7 @@ import { formatNumber, formatPercent, formatPosition } from "@/lib/utils";
 const categoryIcons = {
   "rising-keywords": TrendingUp,
   "risky-keywords": AlertTriangle,
-  "zero-click-pages": MousePointerOff,
+  "zero-click-pages": MousePointer2Off,
   "declining-pages": TrendingDown,
 };
 

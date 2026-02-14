@@ -37,7 +37,7 @@ export const CATEGORY_LABELS = {
     bgColor: "bg-amber-50",
     textColor: "text-amber-700",
     borderColor: "border-amber-200",
-    icon: "MousePointerOff",
+    icon: "MousePointer2Off",
   },
   "declining-pages": {
     title: "Trafigi Dusen Sayfalar",

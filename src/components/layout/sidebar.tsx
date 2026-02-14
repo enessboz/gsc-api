@@ -8,7 +8,7 @@ import {
   BarChart3,
   TrendingUp,
   AlertTriangle,
-  MousePointerOff,
+  MousePointer2Off,
   TrendingDown,
   FileText,
   Settings,
@@ -34,7 +34,7 @@ const navItems = [
     children: [
       { label: "Yukselen Kelimeler", href: "/analysis/rising-keywords", icon: TrendingUp },
       { label: "Riskli Kelimeler", href: "/analysis/risky-keywords", icon: AlertTriangle },
-      { label: "Sifir Tiklama", href: "/analysis/zero-click", icon: MousePointerOff },
+      { label: "Sifir Tiklama", href: "/analysis/zero-click", icon: MousePointer2Off },
       { label: "Dusen Sayfalar", href: "/analysis/declining-pages", icon: TrendingDown },
     ],
   },
